@@ -1,11 +1,11 @@
 {
-    "name": "dose_checker",
-    "short_name": "dose_checker",
+    "name": "小児調剤ツール",
+    "short_name": "小児調剤",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F4F8FF",
+    "theme_color": "#2D7FF9",
+    "description": "小児用量計算と水剤調剤計算を支援する薬剤師向けアプリ",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
